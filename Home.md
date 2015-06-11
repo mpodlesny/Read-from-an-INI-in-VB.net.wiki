@@ -6,7 +6,8 @@
 
 
 2] Create a public function that can read anything from any INI file simply by passing a couple of parameters:
-     public Function ReadValue(ByVal section As String, ByVal key As String, ByVal iniPATH As String) As String
+     public Function ReadValue(ByVal section As String, ByVal key As String, ByVal iniPATH As String) As
+     String
         Dim sb As New System.Text.StringBuilder(255)
 
         Dim i = GetPrivateProfileString(section, key, "", sb, 255, iniPATH)
