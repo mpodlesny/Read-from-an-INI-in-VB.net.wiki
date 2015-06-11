@@ -16,8 +16,10 @@
       End Function
 
 3] Call the ReadValue function where you need to in order get the data from the INI file:
+
      ReadValue("GREATPLAINSFILE", "filename", iniFILENAME)
 
 Here is what a sample INI file would look like:
+
      [GREATPLAINSFILE]
      filename=2015611-9725.csv
